@@ -163,12 +163,14 @@ param_grid = {
 ## 📈 Visualizations
 
 ### Feature Importance: What Drives Demand?
-![Feature Importance](visualizations/feature_importance.png)
+![Feature Importance](visualizations/feature_importance.png) <img width="1643" height="1648" alt="feature_importance" src="https://github.com/user-attachments/assets/712d0ba9-c49c-4c60-944f-43ca7db1aeac" />
+
 
 *Promotion is the #1 demand driver at 57.6% — far exceeding price (7.8%) and competitor pricing (2.7%)*
 
 ### Model Performance: Actual vs Predicted
-![Actual vs Predicted](visualizations/actual_vs_predicted.png)
+![Actual vs Predicted](visualizations/actual_vs_predicted.png) <img width="2964" height="1764" alt="actual_vs_predicted" src="https://github.com/user-attachments/assets/11916b84-528a-4dee-8b0a-ca43c1df7946" />
+
 
 *XGBoost captures demand trends across the full range (0–350 units)*
 
@@ -290,8 +292,8 @@ This demand forecasting framework is directly applicable to:
 ## 👤 Author
 
 **Shivam Pawar**  
-MS Data Science & Analytics, California State University, Chico (GPA: 3.9)  
-Graduating May 2026
+MS Data Science & Analytics, California State University, Chico  
+
 
 📧 [shivampawars@gmail.com](mailto:shivampawars@gmail.com)  
 💼 [linkedin.com/in/shivam-pawar09](https://linkedin.com/in/shivam-pawar09/)  
